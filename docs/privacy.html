@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>메타 오토클릭커 (MetaAutoClicker) — 개인정보처리방침 / Privacy Policy</title>
+<style>
+  :root { color-scheme: light; }
+  html, body { margin: 0; padding: 0; background: #ffffff; color: #000000; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", sans-serif; font-weight: 700; line-height: 1.65; padding: 24px; max-width: 760px; margin: 0 auto; }
+  h1 { font-size: 30px; font-weight: 900; border-bottom: 4px solid #000; padding-bottom: 8px; margin: 0 0 8px; }
+  h2 { font-size: 20px; font-weight: 900; border-bottom: 4px solid #000; padding-bottom: 4px; margin: 28px 0 10px; }
+  h3 { font-size: 17px; font-weight: 900; margin: 18px 0 8px; }
+  p, li { font-size: 15px; }
+  a { color: #000; text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 4px; }
+  a:hover { background: #ffff00; }
+  ul { padding-left: 22px; }
+  .meta { font-size: 13px; color: #000; background: #ffff00; display: inline-block; padding: 2px 8px; border: 3px solid #000; margin-bottom: 24px; }
+  .lang-divider { margin: 48px 0 24px; border: 0; border-top: 6px solid #000; }
+  footer { margin-top: 48px; padding-top: 16px; border-top: 4px solid #000; font-size: 14px; }
+</style>
+</head>
+<body>
+
+<h1>개인정보처리방침</h1>
+<div class="meta">시행일: 2026-06-01 &middot; 버전 1.4</div>
+
+<p>본 방침은 <strong>메타 오토클릭커 (MetaAutoClicker)</strong> Android 애플리케이션(이하 &ldquo;본 앱&rdquo;)에 적용됩니다. 본 앱은 사용자가 화면에 직접 지정한 위치를 정해진 간격으로 자동 탭/스와이프하는 개인용 자동 클릭 도구입니다.</p>
+
+<h2>1. 수집하는 개인정보</h2>
+<p>본 앱은 어떠한 개인정보도 수집하지 않습니다. 사용자 식별, 위치, 연락처, 기기 식별자, 광고 ID, 사용 통계, 분석(analytics) 데이터를 수집하거나 외부로 전송하지 않습니다. 본 앱에는 광고 SDK, 분석 SDK, 추적 라이브러리가 일절 포함되어 있지 않습니다.</p>
+
+<h2>2. 접근성 서비스(Accessibility Service) 사용</h2>
+<p>본 앱의 핵심 기능(자동 탭/스와이프)은 Android <strong>접근성 서비스</strong>를 통해 동작합니다. 본 앱은 접근성 API를 <strong>오직 사용자가 사전에 정의한 고정 스크립트(예: &ldquo;X 위치를 N밀리초 간격으로 탭&rdquo;)에 따라 제스처를 디스패치(dispatchGesture)하는 용도로만</strong> 사용합니다.</p>
+<ul>
+  <li>본 앱은 화면 내용을 읽지 않습니다 — 접근성 설정에서 <code>canRetrieveWindowContent=false</code> 로 화면 콘텐츠 수집을 비활성화합니다.</li>
+  <li>본 앱은 비밀번호·입력 필드·화면 텍스트·알림 내용 등 어떠한 화면 정보도 읽거나 저장하거나 전송하지 않습니다.</li>
+  <li>본 앱은 스스로 판단하여 행동하지 않으며, 사용자가 정의한 결정적(deterministic) 규칙만 수행합니다.</li>
+</ul>
+
+<h2>3. 기기 내 저장 데이터</h2>
+<p>사용자가 만든 설정값(클릭 간격·반복 횟수 등)과 저장한 스크립트(탭/스와이프 좌표 목록·이름)는 <strong>오직 사용자 기기 내부의 앱 샌드박스</strong>(SharedPreferences / 내부 파일)에만 저장됩니다. 이 데이터는 외부 서버로 전송되지 않으며, 앱 삭제 시 함께 제거됩니다.</p>
+
+<h2>4. 권한</h2>
+<ul>
+  <li><strong>접근성 서비스</strong> — 자동 탭/스와이프 제스처 수행(필수)</li>
+  <li><strong>WAKE_LOCK</strong> — 실행 중 화면 절전으로 동작이 멈추지 않도록</li>
+  <li><strong>POST_NOTIFICATIONS</strong> — 실행 중 상태 알림 표시</li>
+  <li><strong>VIBRATE</strong> — 시작/정지 햅틱 피드백</li>
+  <li><strong>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</strong> — 절전 모드에서도 타이밍 정확도 유지(선택)</li>
+</ul>
+<p>본 앱은 인터넷 권한을 선언하지 않습니다. 업데이트는 Google Play 스토어를 통해서만 이루어집니다.</p>
+
+<h2>5. 데이터 공유 / 제3자 제공</h2>
+<p>본 앱은 어떠한 데이터도 제3자에게 공유, 판매, 제공하지 않으며, 네트워크로 데이터를 전송하지 않습니다.</p>
+
+<h2>6. 광고 및 트래커</h2>
+<p>본 앱은 광고를 표시하지 않으며, 어떠한 광고 SDK, 분석 SDK, 추적 라이브러리도 포함하지 않습니다.</p>
+
+<h2>7. 어린이 개인정보 보호</h2>
+<p>본 앱은 만 13세 미만 아동을 직접 대상으로 하지 않으며, 어떠한 개인정보도 수집하지 않으므로 COPPA / 가족 정책 측면에서 별도 식별 데이터를 보유하지 않습니다.</p>
+
+<h2>8. 보안</h2>
+<p>기기 내부에 저장되는 설정·스크립트는 Android 표준 앱 샌드박스(다른 앱이 접근 불가) 영역에 저장됩니다. 본 앱은 민감 정보를 저장하지 않습니다.</p>
+
+<h2>9. 방침 변경</h2>
+<p>본 방침이 변경될 경우, 변경 사항은 본 페이지에 게시되며 시행일이 갱신됩니다.</p>
+
+<h2>10. 문의</h2>
+<p>본 방침에 대한 문의: <a href="mailto:support@baligames.xyz">support@baligames.xyz</a></p>
+
+<hr class="lang-divider">
+
+<h1>Privacy Policy (English)</h1>
+<div class="meta">Effective: 2026-06-01 &middot; Version 1.4</div>
+
+<p>This policy applies to the <strong>MetaAutoClicker</strong> Android application ("the App"), a personal auto-clicking tool that performs taps and swipes at user-defined screen positions on a fixed schedule.</p>
+
+<h3>1. Personal Information We Collect</h3>
+<p>The App collects no personal information. We do not collect, transmit, or process user identifiers, location, contacts, device identifiers, advertising IDs, usage statistics, or analytics. The App contains no advertising, analytics, or tracking SDKs of any kind.</p>
+
+<h3>2. Use of the Accessibility Service</h3>
+<p>The App's core feature (automated taps/swipes) is delivered through the Android <strong>Accessibility Service</strong>. The App uses the accessibility API <strong>solely to dispatch gestures (dispatchGesture) according to a fixed, user-defined script</strong> (e.g. "tap position X every N milliseconds").</p>
+<ul>
+  <li>The App does not read screen content — <code>canRetrieveWindowContent=false</code> disables window-content retrieval.</li>
+  <li>The App never reads, stores, or transmits passwords, input fields, on-screen text, or notification content.</li>
+  <li>The App takes no autonomous decisions; it executes only the deterministic rules the user defined.</li>
+</ul>
+
+<h3>3. Data Stored On Your Device</h3>
+<p>User-created settings (click interval, repeat count, etc.) and saved scripts (tap/swipe coordinate lists and labels) are stored <strong>only on your device</strong> in the app sandbox (SharedPreferences / internal files). This data never leaves the device and is removed when the App is uninstalled.</p>
+
+<h3>4. Permissions</h3>
+<ul>
+  <li><strong>Accessibility Service</strong> — perform tap/swipe gestures (required)</li>
+  <li><strong>WAKE_LOCK</strong> — keep running while the screen would otherwise sleep</li>
+  <li><strong>POST_NOTIFICATIONS</strong> — show a running-status notification</li>
+  <li><strong>VIBRATE</strong> — start/stop haptic feedback</li>
+  <li><strong>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</strong> — keep timing accurate in battery saver (optional)</li>
+</ul>
+<p>The App declares no INTERNET permission. Updates are delivered exclusively through the Google Play Store.</p>
+
+<h3>5. Data Sharing</h3>
+<p>The App does not share, sell, or transmit any data to third parties, and performs no network transmission.</p>
+
+<h3>6. Advertising &amp; Trackers</h3>
+<p>The App contains no advertising, no advertising SDKs, no analytics SDKs, and no third-party trackers.</p>
+
+<h3>7. Children's Privacy</h3>
+<p>The App is not directed at children under 13 and collects no information of any kind, so it holds no identifiable data subject to COPPA or Google Play Families policies.</p>
+
+<h3>8. Security</h3>
+<p>Settings and scripts stored on your device remain in the standard Android app sandbox (inaccessible to other apps). The App stores no sensitive information.</p>
+
+<h3>9. Changes to This Policy</h3>
+<p>Updates to this policy will be posted on this page with a revised effective date.</p>
+
+<h3>10. Contact</h3>
+<p>Questions: <a href="mailto:support@baligames.xyz">support@baligames.xyz</a></p>
+
+<footer>
+  &copy; MetaMoni &middot; MetaAutoClicker
+</footer>
+
+</body>
+</html>
